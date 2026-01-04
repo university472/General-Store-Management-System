@@ -1,0 +1,2 @@
+#id|name|category|qty|price|active
+1|surf|poweder|5|50|1

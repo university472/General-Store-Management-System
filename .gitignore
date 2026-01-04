@@ -1,0 +1,13 @@
+# C++ build files
+*.exe
+*.o
+*.obj
+*.out
+
+# Logs
+*.log
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db

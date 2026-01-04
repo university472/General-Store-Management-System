@@ -1,0 +1,3 @@
+ujavaid472_db_user
+Umer@31304
+mongodb+srv://ujavaid472_db_user:Umer@31304@cluster0.tqhyabu.mongodb.net/?appName=Cluster0
